@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Budějce City: Černá věž (black tower) on red -->
+  <rect width="32" height="32" rx="6" fill="#c62828"/>
+  <path fill="#fff" d="M12.5 30V13h-1.6v-1.6h1.9c0-2.4 1.4-3.6 2.4-4V5.2L16 1.5l.8 3.7v2.2c1 .4 2.4 1.6 2.4 4h1.9V13h-1.6v17z"/>
+  <path fill="#c62828" d="M15.2 16h1.6v2.6h-1.6zM15.2 22h1.6v2.6h-1.6z"/>
+</svg>
