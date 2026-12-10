@@ -5609,7 +5609,7 @@ attribute float size_;`).replace(`gl_PointSize = size;`,`gl_PointSize = size * s
 #hud .help .k>span:first-child{min-width:64px;display:flex;gap:3px}
 #hud .help .foot{margin-top:10px;font:600 11px var(--hb-body);color:rgba(255,255,255,.55)}
 #hud .help.closed{opacity:0;transform:translate(-30px,-50%)}
-#hud .helpTab{position:absolute;left:18px;bottom:236px;display:flex;align-items:center;gap:9px;padding:7px 14px;background:rgba(10,11,15,.62);border-bottom:3px solid var(--hb-red);border-radius:3px;font:800 19px var(--hb-body);text-shadow:0 1px 3px #000;opacity:0;transition:opacity .35s} /* owner 2026-12-10: as big as the other key prompts */
+#hud .helpTab{position:absolute;left:18px;bottom:260px;display:flex;align-items:center;gap:9px;padding:7px 14px;background:rgba(10,11,15,.62);border-bottom:3px solid var(--hb-red);border-radius:3px;font:800 19px var(--hb-body);text-shadow:0 1px 3px #000;opacity:0;transition:opacity .35s} /* owner 2026-12-10: as big as the other key prompts */
 #hud .helpTab.on{opacity:.9;pointer-events:auto;cursor:pointer}
 
 /* arrest bar, big banner, landmark card */
@@ -5643,7 +5643,7 @@ attribute float size_;`).replace(`gl_PointSize = size;`,`gl_PointSize = size * s
     počítači (nebo po smazání prohlížeče) ho vlož sem.</p>
     <div class="row"><button class="mk">Vytvořit kód</button><input class="out" readonly placeholder="HB1-…"><button class="cp">Kopírovat</button></div>
     <div class="row"><input class="in" placeholder="Vlož kód HB1-…"><button class="ld">Načíst</button></div>`;let i=r.querySelector(`.out`),a=r.querySelector(`.in`);for(let e of[i,a])for(let t of[`keydown`,`keyup`])e.addEventListener(t,e=>e.stopPropagation());return r.querySelector(`.mk`).onclick=async()=>{i.value=await TT(e(),t()),i.select()},r.querySelector(`.cp`).onclick=async()=>{i.value||=await TT(e(),t());try{await navigator.clipboard.writeText(i.value),n(`Kód zkopírován`)}catch{i.select(),n(`Kód označen – zkopíruj Ctrl+C`)}},r.querySelector(`.ld`).onclick=async()=>{await DT(a.value)?(n(`Kód načten – hra se spouští znovu`),setTimeout(()=>location.reload(),600)):n(`Tohle není platný kód Budějce City`)},r}var AT=`
-#hb-save{position:fixed;left:18px;bottom:290px;z-index:12;width:470px;max-width:calc(100vw - 36px);padding:14px 16px 12px;display:none;
+#hb-save{position:fixed;left:18px;bottom:312px;z-index:12;width:470px;max-width:calc(100vw - 36px);padding:14px 16px 12px;display:none;
   background:linear-gradient(180deg,rgba(14,15,19,.97),rgba(10,11,14,.97));border-left:3px solid var(--hb-red);color:#eef0f3;box-shadow:0 10px 30px rgba(0,0,0,.45)}
 #hb-save.on{display:block}
 /* phones: the minimap sits top-left and the joystick zone takes the bottom-left */
